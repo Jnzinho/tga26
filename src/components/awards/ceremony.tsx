@@ -14,7 +14,6 @@ type Slide = { kind: "intro" } | { kind: "nominees"; index: number } | { kind: "
 interface CeremonyProps {
   awards: CommitteeResult[];
   committeeSize: number;
-  exitHref: string;
 }
 
 function buildSlides(count: number): Slide[] {
@@ -32,7 +31,7 @@ function isControl(target: EventTarget | null) {
   return target instanceof HTMLElement && ["BUTTON", "A", "INPUT"].includes(target.tagName);
 }
 
-export function Ceremony({ awards, committeeSize, exitHref }: CeremonyProps) {
+export function Ceremony({ awards, committeeSize }: CeremonyProps) {
   const slides = buildSlides(awards.length);
   const [position, setPosition] = useState(0);
   const stageRef = useRef<HTMLDivElement>(null);
@@ -85,14 +84,14 @@ export function Ceremony({ awards, committeeSize, exitHref }: CeremonyProps) {
           <button type="button" onClick={toggleFullscreen} className="flex items-center gap-2 transition-colors duration-150 ease-out hover:text-ink">
             Tela cheia <Keycap>F</Keycap>
           </button>
-          <Link href={exitHref} className="transition-colors duration-150 ease-out hover:text-ink">
+          <Link href="/admin" className="transition-colors duration-150 ease-out hover:text-ink">
             Sair
           </Link>
         </div>
       </header>
 
       <main key={position} className="flex flex-1 flex-col justify-center px-6 py-8">
-        {slide.kind === "intro" && <Intro committeeSize={committeeSize} categoryCount={awards.length} />}
+        {slide.kind === "intro" && <Intro />}
         {slide.kind === "nominees" && award && <Nominees award={award} />}
         {slide.kind === "winner" && award && <Winner award={award} committeeSize={committeeSize} />}
         {slide.kind === "finale" && <Finale awards={awards} />}
@@ -113,16 +112,12 @@ export function Ceremony({ awards, committeeSize, exitHref }: CeremonyProps) {
   );
 }
 
-function Intro({ committeeSize, categoryCount }: { committeeSize: number; categoryCount: number }) {
+function Intro() {
   return (
     <div className="mx-auto grid w-full max-w-6xl items-center gap-8 lg:grid-cols-[1fr_1.2fr]">
       <div className="rise flex flex-col gap-4">
         <p className="font-mono text-2xl leading-6 text-yolk">Premiação do grupo</p>
         <h1 className="text-6xl leading-none font-medium sm:text-7xl">Vaca Amarela Awards</h1>
-        <p className="max-w-md text-lg leading-7 text-ink-2">
-          {committeeSize} membros no comitê, {categoryCount} categorias. Leva quem teve mais torcida do grupo, e o
-          palpite desempata.
-        </p>
       </div>
       <PsxCow className="aspect-[4/3] w-full" resolution={220} />
     </div>

@@ -3,8 +3,8 @@
 O bolão do grupo pro The Game Awards 2026, com cara de menu de PS1 num monitor CRT. Cada pessoa marca, em cada categoria, o **palpite** (quem vai levar) e a **torcida** (quem queria que levasse), ou pula a categoria. Depois da premiação, a organização marca os vencedores e libera o ranking pra todo mundo.
 
 - **Votantes:** entram com uma senha geral, escolhem um apelido e votam. O voto fica preso ao aparelho (cookie) e dá pra editar até a votação fechar.
-- **Organização:** acessa `/admin/<ADMIN_TOKEN>` pra ver quem votou, as curiosidades e os votos por categoria, marcar vencedores, encerrar a votação e liberar os resultados.
-- **Vaca Amarela Awards:** pelo painel, a organização abre uma cerimônia em tela cheia (`/admin/<ADMIN_TOKEN>/vaca-amarela-awards`). Os votantes são o comitê: em cada categoria leva quem teve mais torcida, e o palpite desempata. Use → ou espaço pra avançar, ← pra voltar e F pra tela cheia. O Jogo do Ano fica por último.
+- **Organização:** acessa `/admin`, entra com a senha de admin e vê quem votou, as curiosidades e os votos por categoria, marcar vencedores, encerrar a votação e liberar os resultados.
+- **Vaca Amarela Awards:** pelo painel, a organização abre uma cerimônia em tela cheia (`/admin/vaca-amarela-awards`). Os votantes são o comitê: em cada categoria leva quem teve mais torcida, e o palpite desempata. Use → ou espaço pra avançar, ← pra voltar e F pra tela cheia. O Jogo do Ano fica por último.
 
 A vaca amarela de megafone é um modelo low-poly feito em código com three.js (`src/lib/psx-cow.ts`), renderizado em baixa resolução com vértices tremidos, textura afim e cor reduzida com pontilhado, como no PS1.
 
@@ -15,7 +15,7 @@ Stack: Next.js 16 + Postgres (Supabase) + Vercel. As tabelas são criadas sozinh
 | Variável | O que é |
 | --- | --- |
 | `VOTE_PASSWORD` | Senha que você manda pra galera. Trocar a senha desloga todo mundo (os votos continuam salvos). |
-| `ADMIN_TOKEN` | Parte secreta do link de admin. Use algo longo e aleatório: `openssl rand -hex 16` |
+| `ADMIN_PASSWORD` | Senha do painel em `/admin`. Use algo longo e aleatório: `openssl rand -hex 16`. Trocar a senha desloga o painel e todos os votantes (os votos continuam salvos). |
 | `POSTGRES_URL` ou `DATABASE_URL` | String de conexão do Postgres. A integração Supabase da Vercel cria `POSTGRES_URL` sozinha. |
 
 ## Rodar local
@@ -25,7 +25,7 @@ Precisa de um Postgres rodando. Crie o `.env.local`:
 ```
 DATABASE_URL=postgres://localhost:5432/tga_bolao
 VOTE_PASSWORD=uma-senha
-ADMIN_TOKEN=um-token
+ADMIN_PASSWORD=outra-senha
 ```
 
 ```bash
@@ -54,7 +54,7 @@ pnpm test
 
    Sem a integração: crie um projeto em supabase.com, clique em **Connect**, copie a URI do **Transaction pooler** (porta 6543), troque `[YOUR-PASSWORD]` pela senha do banco e salve como `DATABASE_URL` na Vercel.
 
-3. **Senha e token.** Em **Settings → Environment Variables**, adicione `VOTE_PASSWORD` e `ADMIN_TOKEN` (ambiente Production).
+3. **Senhas.** Em **Settings → Environment Variables**, adicione `VOTE_PASSWORD` e `ADMIN_PASSWORD` (ambiente Production).
 
 4. **Publicar de verdade.** As variáveis só valem a partir do próximo deploy:
 
@@ -62,12 +62,12 @@ pnpm test
    npx vercel --prod
    ```
 
-5. **Mandar pra galera:** o link do site + a senha. Guarde pra você o link `https://<seu-site>/admin/<ADMIN_TOKEN>`.
+5. **Mandar pra galera:** o link do site + a senha. O painel fica em `https://<seu-site>/admin`, com a senha de admin.
 
 ## Na noite da premiação
 
 1. Quando a transmissão começar, clique em **Encerrar votação** no admin.
-2. No painel, abra o **modo ao vivo** (`/admin/<ADMIN_TOKEN>/ao-vivo`). A cada categoria anunciada, toque na capa de quem ganhou: aparece na hora quem acertou, quem errou (e em quem apostou) e o ranking atualizado. "Próxima sem vencedor" pula pra próxima categoria pendente.
+2. No painel, abra o **modo ao vivo** (`/admin/ao-vivo`). A cada categoria anunciada, toque na capa de quem ganhou: aparece na hora quem acertou, quem errou (e em quem apostou) e o ranking atualizado. "Próxima sem vencedor" pula pra próxima categoria pendente.
 3. No fim, clique em **Liberar resultado**. Quem abrir o site vê o ranking, as curiosidades e quem votou em quem.
 4. Compartilhe a tela e clique em **Abrir cerimônia** pra apresentar o Vaca Amarela Awards.
 

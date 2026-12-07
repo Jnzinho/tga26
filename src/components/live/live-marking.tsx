@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { markWinnerLiveAction, setVotingOpenAction } from "@/app/admin/[token]/actions";
+import { markWinnerLiveAction, setVotingOpenAction } from "@/app/admin/actions";
 import { Cover } from "@/components/cover";
 import { CheckIcon, ChevronRightIcon, HeartIcon, TrophyIcon } from "@/components/icons";
 import { Masthead } from "@/components/masthead";
@@ -11,7 +11,6 @@ import { categoryOutcome, formatNames, leaderboard, ranks } from "@/lib/stats";
 import type { Ballot, Category, Nominee } from "@/lib/types";
 
 interface LiveMarkingProps {
-  token: string;
   categories: Category[];
   ballots: Ballot[];
   initialWinners: Record<string, string>;
@@ -34,7 +33,7 @@ function predictionCount(category: Category, ballots: Ballot[], nomineeId: strin
   }).length;
 }
 
-export function LiveMarking({ token, categories, ballots, initialWinners, votingOpen }: LiveMarkingProps) {
+export function LiveMarking({ categories, ballots, initialWinners, votingOpen }: LiveMarkingProps) {
   const [winners, setWinners] = useState(initialWinners);
   const [selected, setSelected] = useState(() => Math.max(categories.findIndex((category) => !initialWinners[category.id]), 0));
   const [lastScored, setLastScored] = useState<string | null>(null);
@@ -61,7 +60,7 @@ export function LiveMarking({ token, categories, ballots, initialWinners, voting
     setWinners(next);
     setLastScored(nomineeId ? category.id : null);
     setError(null);
-    const saved = await markWinnerLiveAction(token, category.id, nomineeId).catch(() => false);
+    const saved = await markWinnerLiveAction(category.id, nomineeId).catch(() => false);
     if (!saved) {
       setWinners(previous);
       setError("Não salvou o vencedor. Confira a conexão e marque de novo");
@@ -73,7 +72,7 @@ export function LiveMarking({ token, categories, ballots, initialWinners, voting
   return (
     <>
       <Masthead>
-        <Link href={`/admin/${token}`} className="transition-colors duration-150 ease-out hover:text-ink">
+        <Link href="/admin" className="transition-colors duration-150 ease-out hover:text-ink">
           Painel
         </Link>
       </Masthead>
@@ -81,7 +80,7 @@ export function LiveMarking({ token, categories, ballots, initialWinners, voting
       {votingOpen && (
         <div className="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-3 px-6 pb-4">
           <p className="text-ink-2">A votação ainda está aberta. Encerre pra ninguém mudar o voto depois de saber o vencedor.</p>
-          <form action={setVotingOpenAction.bind(null, token, false)}>
+          <form action={setVotingOpenAction.bind(null, false)}>
             <button type="submit" className={secondaryButton}>
               Encerrar votação
             </button>
@@ -162,7 +161,7 @@ export function LiveMarking({ token, categories, ballots, initialWinners, voting
             ) : (
               <div className="flex flex-col items-start gap-3">
                 <p className="text-ink-2">Todas as categorias têm vencedor. Libere o resultado no painel.</p>
-                <Link href={`/admin/${token}`} className={primaryButton}>
+                <Link href="/admin" className={primaryButton}>
                   Ir pro painel <ChevronRightIcon className="text-sm" />
                 </Link>
               </div>
