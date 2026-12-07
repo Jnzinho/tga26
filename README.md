@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bolão TGA Vaca Amarela
 
-## Getting Started
+O bolão do grupo pro The Game Awards 2026, com cara de menu de PS1 num monitor CRT. Cada pessoa marca, em cada categoria, o **palpite** (quem vai levar) e a **torcida** (quem queria que levasse), ou pula a categoria. Depois da premiação, a organização marca os vencedores e libera o ranking pra todo mundo.
 
-First, run the development server:
+- **Votantes:** entram com uma senha geral, escolhem um apelido e votam. O voto fica preso ao aparelho (cookie) e dá pra editar até a votação fechar.
+- **Organização:** acessa `/admin/<ADMIN_TOKEN>` pra ver quem votou, as curiosidades e os votos por categoria, marcar vencedores, encerrar a votação e liberar os resultados.
+- **Vaca Amarela Awards:** pelo painel, a organização abre uma cerimônia em tela cheia (`/admin/<ADMIN_TOKEN>/vaca-amarela-awards`). Os votantes são o comitê: em cada categoria leva quem teve mais torcida, e o palpite desempata. Use → ou espaço pra avançar, ← pra voltar e F pra tela cheia. O Jogo do Ano fica por último.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+A vaca amarela de megafone é um modelo low-poly feito em código com three.js (`src/lib/psx-cow.ts`), renderizado em baixa resolução com vértices tremidos, textura afim e cor reduzida com pontilhado, como no PS1.
+
+Stack: Next.js 16 + Postgres (Supabase) + Vercel. As tabelas são criadas sozinhas no primeiro acesso.
+
+## Variáveis de ambiente
+
+| Variável | O que é |
+| --- | --- |
+| `VOTE_PASSWORD` | Senha que você manda pra galera. Trocar a senha desloga todo mundo (os votos continuam salvos). |
+| `ADMIN_TOKEN` | Parte secreta do link de admin. Use algo longo e aleatório: `openssl rand -hex 16` |
+| `POSTGRES_URL` ou `DATABASE_URL` | String de conexão do Postgres. A integração Supabase da Vercel cria `POSTGRES_URL` sozinha. |
+
+## Rodar local
+
+Precisa de um Postgres rodando. Crie o `.env.local`:
+
+```
+DATABASE_URL=postgres://localhost:5432/tga_bolao
+VOTE_PASSWORD=uma-senha
+ADMIN_TOKEN=um-token
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+```bash
+pnpm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Testes das estatísticas:
 
-## Learn More
+```bash
+pnpm test
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Publicar (uns 10 minutos)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **Criar o projeto na Vercel.** Dentro desta pasta, rode o comando abaixo. Ele pede login no navegador; depois aceite as opções padrão.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   npx vercel
+   ```
 
-## Deploy on Vercel
+2. **Criar o banco.** No painel da Vercel, abra o projeto, vá em **Storage → Create Database → Supabase** (plano grátis) e conecte ao projeto. A Vercel adiciona `POSTGRES_URL` e as outras variáveis do banco sozinha.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   Sem a integração: crie um projeto em supabase.com, clique em **Connect**, copie a URI do **Transaction pooler** (porta 6543), troque `[YOUR-PASSWORD]` pela senha do banco e salve como `DATABASE_URL` na Vercel.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. **Senha e token.** Em **Settings → Environment Variables**, adicione `VOTE_PASSWORD` e `ADMIN_TOKEN` (ambiente Production).
+
+4. **Publicar de verdade.** As variáveis só valem a partir do próximo deploy:
+
+   ```bash
+   npx vercel --prod
+   ```
+
+5. **Mandar pra galera:** o link do site + a senha. Guarde pra você o link `https://<seu-site>/admin/<ADMIN_TOKEN>`.
+
+## Na noite da premiação
+
+1. Quando a transmissão começar, clique em **Encerrar votação** no admin.
+2. No painel, abra o **modo ao vivo** (`/admin/<ADMIN_TOKEN>/ao-vivo`). A cada categoria anunciada, toque na capa de quem ganhou: aparece na hora quem acertou, quem errou (e em quem apostou) e o ranking atualizado. "Próxima sem vencedor" pula pra próxima categoria pendente.
+3. No fim, clique em **Liberar resultado**. Quem abrir o site vê o ranking, as curiosidades e quem votou em quem.
+4. Compartilhe a tela e clique em **Abrir cerimônia** pra apresentar o Vaca Amarela Awards.
+
+## Editar indicados
+
+Os indicados ficam em `src/data/catalog.json`. As capas em `public/covers/` são versões em baixa resolução e paleta reduzida (estilo PS1); as originais estão em `assets/covers-original/`. Os `id` dos indicados ficam gravados nos votos: dá pra corrigir nomes e imagens à vontade, mas não troque o `id` de quem já pode ter recebido voto.
+
+**Players' Voice:** quando este app foi feito (7/12), os 5 finalistas ainda não tinham saído, então a categoria lista os 10 jogos da 2ª fase. Quando a lista final sair, apague do JSON os eliminados e publique de novo.
+
+Fonte dos indicados: página da Wikipedia "The Game Awards 2026" (que cita Variety, Polygon e IGN), conferida categoria por categoria com a lista completa da Dexerto.
+
+## Limites conhecidos
+
+- A trava de "um voto por aparelho" usa um cookie. Aba anônima, outro navegador ou limpar os cookies permite votar de novo com **outro** apelido (o mesmo apelido é bloqueado). Se aparecer voto duplicado, apague pelo admin.
+- Quem trocar de celular perde o acesso ao próprio voto. O admin pode apagar o voto antigo pra pessoa votar de novo com o mesmo apelido.

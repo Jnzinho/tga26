@@ -1,0 +1,1520 @@
+{
+  "ceremony": {
+    "startsAt": "2026-12-11T00:30:00Z",
+    "label": "Quinta, 10 de dezembro, 21h30 (Brasília)"
+  },
+  "categories": [
+    {
+      "id": "game-of-the-year",
+      "name": "Game of the Year",
+      "namePt": "Jogo do Ano",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "007 First Light",
+          "id": "game-of-the-year--007-first-light",
+          "developer": "IO Interactive",
+          "publisher": "IO Interactive",
+          "gameKey": "007-first-light",
+          "image": "/covers/007-first-light.webp"
+        },
+        {
+          "title": "Control Resonant",
+          "id": "game-of-the-year--control-resonant",
+          "developer": "Remedy Entertainment",
+          "publisher": "Remedy Entertainment",
+          "gameKey": "control-resonant",
+          "image": "/covers/control-resonant.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "game-of-the-year--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "id": "game-of-the-year--the-legend-of-zelda-ocarina-of-time",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "the-legend-of-zelda-ocarina-of-time",
+          "image": "/covers/the-legend-of-zelda-ocarina-of-time.webp"
+        },
+        {
+          "title": "Phantom Blade Zero",
+          "id": "game-of-the-year--phantom-blade-zero",
+          "developer": "S-Game",
+          "publisher": "S-Game",
+          "gameKey": "phantom-blade-zero",
+          "image": "/covers/phantom-blade-zero.webp"
+        },
+        {
+          "title": "Resident Evil Requiem",
+          "id": "game-of-the-year--resident-evil-requiem",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "resident-evil-requiem",
+          "image": "/covers/resident-evil-requiem.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-game-direction",
+      "name": "Best Game Direction",
+      "namePt": "Melhor Direção de Jogo",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Control Resonant",
+          "id": "best-game-direction--control-resonant",
+          "developer": "Remedy Entertainment",
+          "publisher": "Remedy Entertainment",
+          "gameKey": "control-resonant",
+          "image": "/covers/control-resonant.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "best-game-direction--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "Pragmata",
+          "id": "best-game-direction--pragmata",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "pragmata",
+          "image": "/covers/pragmata.webp"
+        },
+        {
+          "title": "Phantom Blade Zero",
+          "id": "best-game-direction--phantom-blade-zero",
+          "developer": "S-Game",
+          "publisher": "S-Game",
+          "gameKey": "phantom-blade-zero",
+          "image": "/covers/phantom-blade-zero.webp"
+        },
+        {
+          "title": "Resident Evil Requiem",
+          "id": "best-game-direction--resident-evil-requiem",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "resident-evil-requiem",
+          "image": "/covers/resident-evil-requiem.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-narrative",
+      "name": "Best Narrative",
+      "namePt": "Melhor Narrativa",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "007 First Light",
+          "id": "best-narrative--007-first-light",
+          "developer": "IO Interactive",
+          "publisher": "IO Interactive",
+          "gameKey": "007-first-light",
+          "image": "/covers/007-first-light.webp"
+        },
+        {
+          "title": "The Blood of Dawnwalker",
+          "id": "best-narrative--the-blood-of-dawnwalker",
+          "developer": "Rebel Wolves",
+          "publisher": "Bandai Namco Entertainment",
+          "gameKey": "the-blood-of-dawnwalker",
+          "image": "/covers/the-blood-of-dawnwalker.webp"
+        },
+        {
+          "title": "Control Resonant",
+          "id": "best-narrative--control-resonant",
+          "developer": "Remedy Entertainment",
+          "publisher": "Remedy Entertainment",
+          "gameKey": "control-resonant",
+          "image": "/covers/control-resonant.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "best-narrative--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "Resident Evil Requiem",
+          "id": "best-narrative--resident-evil-requiem",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "resident-evil-requiem",
+          "image": "/covers/resident-evil-requiem.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-art-direction",
+      "name": "Best Art Direction",
+      "namePt": "Melhor Direção de Arte",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Control Resonant",
+          "id": "best-art-direction--control-resonant",
+          "developer": "Remedy Entertainment",
+          "publisher": "Remedy Entertainment",
+          "gameKey": "control-resonant",
+          "image": "/covers/control-resonant.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "best-art-direction--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "Mouse: P.I. for Hire",
+          "id": "best-art-direction--mouse-p-i-for-hire",
+          "developer": "Fumi Games",
+          "publisher": "PlaySide Studios",
+          "gameKey": "mouse-p-i-for-hire",
+          "image": "/covers/mouse-p-i-for-hire.webp"
+        },
+        {
+          "title": "Phantom Blade Zero",
+          "id": "best-art-direction--phantom-blade-zero",
+          "developer": "S-Game",
+          "publisher": "S-Game",
+          "gameKey": "phantom-blade-zero",
+          "image": "/covers/phantom-blade-zero.webp"
+        },
+        {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "id": "best-art-direction--the-legend-of-zelda-ocarina-of-time",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "the-legend-of-zelda-ocarina-of-time",
+          "image": "/covers/the-legend-of-zelda-ocarina-of-time.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-score-and-music",
+      "name": "Best Score and Music",
+      "namePt": "Melhor Trilha Sonora",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Ace Combat 8: Wings of Theve",
+          "id": "best-score-and-music--ace-combat-8-wings-of-theve",
+          "developer": "Bandai Namco Aces",
+          "publisher": "Bandai Namco Entertainment",
+          "gameKey": "ace-combat-8-wings-of-theve",
+          "image": "/covers/ace-combat-8-wings-of-theve.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "best-score-and-music--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "id": "best-score-and-music--the-legend-of-zelda-ocarina-of-time",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "the-legend-of-zelda-ocarina-of-time",
+          "image": "/covers/the-legend-of-zelda-ocarina-of-time.webp"
+        },
+        {
+          "title": "Mixtape",
+          "id": "best-score-and-music--mixtape",
+          "developer": "Beethoven & Dinosaur",
+          "publisher": "Annapurna Interactive",
+          "gameKey": "mixtape",
+          "image": "/covers/mixtape.webp"
+        },
+        {
+          "title": "Phantom Blade Zero",
+          "id": "best-score-and-music--phantom-blade-zero",
+          "developer": "S-Game",
+          "publisher": "S-Game",
+          "gameKey": "phantom-blade-zero",
+          "image": "/covers/phantom-blade-zero.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-audio-design",
+      "name": "Best Audio Design",
+      "namePt": "Melhor Design de Áudio",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Ace Combat 8: Wings of Theve",
+          "id": "best-audio-design--ace-combat-8-wings-of-theve",
+          "developer": "Bandai Namco Aces",
+          "publisher": "Bandai Namco Entertainment",
+          "gameKey": "ace-combat-8-wings-of-theve",
+          "image": "/covers/ace-combat-8-wings-of-theve.webp"
+        },
+        {
+          "title": "Control Resonant",
+          "id": "best-audio-design--control-resonant",
+          "developer": "Remedy Entertainment",
+          "publisher": "Remedy Entertainment",
+          "gameKey": "control-resonant",
+          "image": "/covers/control-resonant.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "best-audio-design--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "Resident Evil Requiem",
+          "id": "best-audio-design--resident-evil-requiem",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "resident-evil-requiem",
+          "image": "/covers/resident-evil-requiem.webp"
+        },
+        {
+          "title": "Star Wars: Galactic Racer",
+          "id": "best-audio-design--star-wars-galactic-racer",
+          "developer": "Fuse Games",
+          "publisher": "Secret Mode",
+          "gameKey": "star-wars-galactic-racer",
+          "image": "/covers/star-wars-galactic-racer.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-performance",
+      "name": "Best Performance",
+      "namePt": "Melhor Atuação",
+      "kind": "person",
+      "nominees": [
+        {
+          "title": "Angela Sant'Albano",
+          "id": "best-performance--angela-sant-albano",
+          "subtitle": "como Grace Ashcroft em Resident Evil Requiem",
+          "gameKey": "resident-evil-requiem",
+          "image": "/covers/resident-evil-requiem.webp"
+        },
+        {
+          "title": "Liam McIntyre",
+          "id": "best-performance--liam-mcintyre",
+          "subtitle": "como Wolverine / James Howlett em Marvel's Wolverine",
+          "gameKey": "marvel-s-wolverine",
+          "image": "/covers/marvel-s-wolverine.webp"
+        },
+        {
+          "title": "Manni L. Perez",
+          "id": "best-performance--manni-l-perez",
+          "subtitle": "como Lucia Caminos em Grand Theft Auto VI",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "Patrick Gibson",
+          "id": "best-performance--patrick-gibson",
+          "subtitle": "como James Bond em 007 First Light",
+          "gameKey": "007-first-light",
+          "image": "/covers/007-first-light.webp"
+        },
+        {
+          "title": "Rahul Kohli",
+          "id": "best-performance--rahul-kohli",
+          "subtitle": "como Arjun Devraj em Saros",
+          "gameKey": "saros",
+          "image": "/covers/saros.webp"
+        }
+      ]
+    },
+    {
+      "id": "innovation-in-accessibility",
+      "name": "Innovation in Accessibility",
+      "namePt": "Inovação em Acessibilidade",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Assassin's Creed Black Flag Resynced",
+          "id": "innovation-in-accessibility--assassin-s-creed-black-flag-resynced",
+          "developer": "Ubisoft Singapore",
+          "publisher": "Ubisoft",
+          "gameKey": "assassin-s-creed-black-flag-resynced",
+          "image": "/covers/assassin-s-creed-black-flag-resynced.webp"
+        },
+        {
+          "title": "Forza Horizon 6",
+          "id": "innovation-in-accessibility--forza-horizon-6",
+          "developer": "Playground Games",
+          "publisher": "Xbox Game Studios",
+          "gameKey": "forza-horizon-6",
+          "image": "/covers/forza-horizon-6.webp"
+        },
+        {
+          "title": "Gears of War: E-Day",
+          "id": "innovation-in-accessibility--gears-of-war-e-day",
+          "developer": "The Coalition",
+          "publisher": "Xbox Game Studios",
+          "gameKey": "gears-of-war-e-day",
+          "image": "/covers/gears-of-war-e-day.webp"
+        },
+        {
+          "title": "Marvel's Wolverine",
+          "id": "innovation-in-accessibility--marvel-s-wolverine",
+          "developer": "Insomniac Games",
+          "publisher": "Sony Interactive Entertainment",
+          "gameKey": "marvel-s-wolverine",
+          "image": "/covers/marvel-s-wolverine.webp"
+        },
+        {
+          "title": "Rhythm Heaven Groove",
+          "id": "innovation-in-accessibility--rhythm-heaven-groove",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "rhythm-heaven-groove",
+          "image": "/covers/rhythm-heaven-groove.webp"
+        }
+      ]
+    },
+    {
+      "id": "games-for-impact",
+      "name": "Games for Impact",
+      "namePt": "Jogos de Impacto",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Big Walk",
+          "id": "games-for-impact--big-walk",
+          "developer": "House House",
+          "publisher": "Panic",
+          "gameKey": "big-walk",
+          "image": "/covers/big-walk.webp"
+        },
+        {
+          "title": "Cairn",
+          "id": "games-for-impact--cairn",
+          "developer": "The Game Bakers",
+          "publisher": "The Game Bakers",
+          "gameKey": "cairn",
+          "image": "/covers/cairn.webp"
+        },
+        {
+          "title": "Forever Ago",
+          "id": "games-for-impact--forever-ago",
+          "developer": "Third Shift",
+          "publisher": "Annapurna Interactive",
+          "gameKey": "forever-ago",
+          "image": "/covers/forever-ago.webp"
+        },
+        {
+          "title": "Life Is Strange: Reunion",
+          "id": "games-for-impact--life-is-strange-reunion",
+          "developer": "Deck Nine",
+          "publisher": "Square Enix",
+          "gameKey": "life-is-strange-reunion",
+          "image": "/covers/life-is-strange-reunion.webp"
+        },
+        {
+          "title": "lily's world XD",
+          "id": "games-for-impact--lily-s-world-xd",
+          "developer": "SonderingEmily",
+          "publisher": "Kwalee",
+          "gameKey": "lily-s-world-xd",
+          "image": "/covers/lily-s-world-xd.webp"
+        },
+        {
+          "title": "Mixtape",
+          "id": "games-for-impact--mixtape",
+          "developer": "Beethoven & Dinosaur",
+          "publisher": "Annapurna Interactive",
+          "gameKey": "mixtape",
+          "image": "/covers/mixtape.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "namePt": "Melhor Jogo Contínuo",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "ARC Raiders",
+          "id": "best-ongoing-game--arc-raiders",
+          "developer": "Embark Studios",
+          "publisher": "Embark Studios",
+          "gameKey": "arc-raiders",
+          "image": "/covers/arc-raiders.webp"
+        },
+        {
+          "title": "Final Fantasy XIV",
+          "id": "best-ongoing-game--final-fantasy-xiv",
+          "developer": "Square Enix",
+          "publisher": "Square Enix",
+          "gameKey": "final-fantasy-xiv",
+          "image": "/covers/final-fantasy-xiv.webp"
+        },
+        {
+          "title": "Fortnite",
+          "id": "best-ongoing-game--fortnite",
+          "developer": "Epic Games",
+          "publisher": "Epic Games",
+          "gameKey": "fortnite",
+          "image": "/covers/fortnite.webp"
+        },
+        {
+          "title": "No Man's Sky",
+          "id": "best-ongoing-game--no-man-s-sky",
+          "developer": "Hello Games",
+          "publisher": "Hello Games",
+          "gameKey": "no-man-s-sky",
+          "image": "/covers/no-man-s-sky.webp"
+        },
+        {
+          "title": "The Witcher 3: Wild Hunt",
+          "id": "best-ongoing-game--the-witcher-3-wild-hunt",
+          "developer": "CD Projekt Red",
+          "publisher": "CD Projekt Red",
+          "gameKey": "the-witcher-3-wild-hunt",
+          "image": "/covers/the-witcher-3-wild-hunt.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-community-support",
+      "name": "Best Community Support",
+      "namePt": "Melhor Suporte à Comunidade",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Crimson Desert",
+          "id": "best-community-support--crimson-desert",
+          "developer": "Pearl Abyss",
+          "publisher": "Pearl Abyss",
+          "gameKey": "crimson-desert",
+          "image": "/covers/crimson-desert.webp"
+        },
+        {
+          "title": "Helldivers II",
+          "id": "best-community-support--helldivers-ii",
+          "developer": "Arrowhead Game Studios",
+          "publisher": "Sony Interactive Entertainment",
+          "gameKey": "helldivers-ii",
+          "image": "/covers/helldivers-ii.webp"
+        },
+        {
+          "title": "No Man's Sky",
+          "id": "best-community-support--no-man-s-sky",
+          "developer": "Hello Games",
+          "publisher": "Hello Games",
+          "gameKey": "no-man-s-sky",
+          "image": "/covers/no-man-s-sky.webp"
+        },
+        {
+          "title": "Warframe",
+          "id": "best-community-support--warframe",
+          "developer": "Digital Extremes",
+          "publisher": "Digital Extremes",
+          "gameKey": "warframe",
+          "image": "/covers/warframe.webp"
+        },
+        {
+          "title": "The Witcher 3: Wild Hunt",
+          "id": "best-community-support--the-witcher-3-wild-hunt",
+          "developer": "CD Projekt Red",
+          "publisher": "CD Projekt Red",
+          "gameKey": "the-witcher-3-wild-hunt",
+          "image": "/covers/the-witcher-3-wild-hunt.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-independent-game",
+      "name": "Best Independent Game",
+      "namePt": "Melhor Jogo Independente",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Big Walk",
+          "id": "best-independent-game--big-walk",
+          "developer": "House House",
+          "publisher": "Panic",
+          "gameKey": "big-walk",
+          "image": "/covers/big-walk.webp"
+        },
+        {
+          "title": "Cairn",
+          "id": "best-independent-game--cairn",
+          "developer": "The Game Bakers",
+          "publisher": "The Game Bakers",
+          "gameKey": "cairn",
+          "image": "/covers/cairn.webp"
+        },
+        {
+          "title": "Denshattack!",
+          "id": "best-independent-game--denshattack",
+          "developer": "Undercoders",
+          "publisher": "Fireshine Games",
+          "gameKey": "denshattack",
+          "image": "/covers/denshattack.webp"
+        },
+        {
+          "title": "Mewgenics",
+          "id": "best-independent-game--mewgenics",
+          "developer": "Edmund McMillen, Tyler Glaiel",
+          "publisher": "Edmund McMillen, Tyler Glaiel",
+          "gameKey": "mewgenics",
+          "image": "/covers/mewgenics.webp"
+        },
+        {
+          "title": "Mina the Hollower",
+          "id": "best-independent-game--mina-the-hollower",
+          "developer": "Yacht Club Games",
+          "publisher": "Yacht Club Games",
+          "gameKey": "mina-the-hollower",
+          "image": "/covers/mina-the-hollower.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-debut-indie-game",
+      "name": "Best Debut Indie Game",
+      "namePt": "Melhor Estreia Indie",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Dressmaker",
+          "id": "best-debut-indie-game--dressmaker",
+          "developer": "Cozy Lives",
+          "publisher": "Free Lives",
+          "gameKey": "dressmaker",
+          "image": "/covers/dressmaker.webp"
+        },
+        {
+          "title": "Esoteric Ebb",
+          "id": "best-debut-indie-game--esoteric-ebb",
+          "developer": "Christoffer Bodegård",
+          "publisher": "Raw Fury",
+          "gameKey": "esoteric-ebb",
+          "image": "/covers/esoteric-ebb.webp"
+        },
+        {
+          "title": "Orbitals",
+          "id": "best-debut-indie-game--orbitals",
+          "developer": "Shapefarm",
+          "publisher": "Kepler Interactive",
+          "gameKey": "orbitals",
+          "image": "/covers/orbitals.webp"
+        },
+        {
+          "title": "Replaced",
+          "id": "best-debut-indie-game--replaced",
+          "developer": "Sad Cat Studios",
+          "publisher": "Thunderful Publishing",
+          "gameKey": "replaced",
+          "image": "/covers/replaced.webp"
+        },
+        {
+          "title": "Silver Pines",
+          "id": "best-debut-indie-game--silver-pines",
+          "developer": "Wych Elm",
+          "publisher": "Team17",
+          "gameKey": "silver-pines",
+          "image": "/covers/silver-pines.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-mobile-game",
+      "name": "Best Mobile Game",
+      "namePt": "Melhor Jogo Mobile",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Arknights: Endfield",
+          "id": "best-mobile-game--arknights-endfield",
+          "developer": "Hypergryph",
+          "publisher": "Gryphline",
+          "gameKey": "arknights-endfield",
+          "image": "/covers/arknights-endfield.webp"
+        },
+        {
+          "title": "Monster Hunter Outlanders",
+          "id": "best-mobile-game--monster-hunter-outlanders",
+          "developer": "TiMi Studio Group",
+          "publisher": "Level Infinite",
+          "gameKey": "monster-hunter-outlanders",
+          "image": "/covers/monster-hunter-outlanders.webp"
+        },
+        {
+          "title": "Neverness to Everness",
+          "id": "best-mobile-game--neverness-to-everness",
+          "developer": "Hotta Studio",
+          "publisher": "Perfect World Games",
+          "gameKey": "neverness-to-everness",
+          "image": "/covers/neverness-to-everness.webp"
+        },
+        {
+          "title": "Pokémon Champions",
+          "id": "best-mobile-game--pokemon-champions",
+          "developer": "The Pokémon Works",
+          "publisher": "The Pokémon Company",
+          "gameKey": "pokemon-champions",
+          "image": "/covers/pokemon-champions.webp"
+        },
+        {
+          "title": "Where Winds Meet",
+          "id": "best-mobile-game--where-winds-meet",
+          "developer": "Everstone Studio",
+          "publisher": "NetEase Games",
+          "gameKey": "where-winds-meet",
+          "image": "/covers/where-winds-meet.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-vr-ar-game",
+      "name": "Best VR / AR Game",
+      "namePt": "Melhor Jogo de VR / AR",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Forefront",
+          "id": "best-vr-ar-game--forefront",
+          "developer": "Triangle Factory",
+          "publisher": "Triangle Factory",
+          "gameKey": "forefront",
+          "image": "/covers/forefront.webp"
+        },
+        {
+          "title": "Into the Radius 2",
+          "id": "best-vr-ar-game--into-the-radius-2",
+          "developer": "CM Immersive",
+          "publisher": "CM Immersive",
+          "gameKey": "into-the-radius-2",
+          "image": "/covers/into-the-radius-2.webp"
+        },
+        {
+          "title": "Little Nightmares VR: Altered Echoes",
+          "id": "best-vr-ar-game--little-nightmares-vr-altered-echoes",
+          "developer": "Iconik",
+          "publisher": "Bandai Namco Entertainment",
+          "gameKey": "little-nightmares-vr-altered-echoes",
+          "image": "/covers/little-nightmares-vr-altered-echoes.webp"
+        },
+        {
+          "title": "Teenage Mutant Ninja Turtles: Empire City",
+          "id": "best-vr-ar-game--teenage-mutant-ninja-turtles-empire-city",
+          "developer": "Cortopia Studios",
+          "publisher": "Beyond Frames",
+          "gameKey": "teenage-mutant-ninja-turtles-empire-city",
+          "image": "/covers/teenage-mutant-ninja-turtles-empire-city.webp"
+        },
+        {
+          "title": "Thief VR: Legacy of Shadow",
+          "id": "best-vr-ar-game--thief-vr-legacy-of-shadow",
+          "developer": "Maze Theory",
+          "publisher": "Vertigo Games",
+          "gameKey": "thief-vr-legacy-of-shadow",
+          "image": "/covers/thief-vr-legacy-of-shadow.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-action-game",
+      "name": "Best Action Game",
+      "namePt": "Melhor Jogo de Ação",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Ace Combat 8: Wings of Theve",
+          "id": "best-action-game--ace-combat-8-wings-of-theve",
+          "developer": "Bandai Namco Aces",
+          "publisher": "Bandai Namco Entertainment",
+          "gameKey": "ace-combat-8-wings-of-theve",
+          "image": "/covers/ace-combat-8-wings-of-theve.webp"
+        },
+        {
+          "title": "Gears of War: E-Day",
+          "id": "best-action-game--gears-of-war-e-day",
+          "developer": "The Coalition",
+          "publisher": "Xbox Game Studios",
+          "gameKey": "gears-of-war-e-day",
+          "image": "/covers/gears-of-war-e-day.webp"
+        },
+        {
+          "title": "Onimusha: Way of the Sword",
+          "id": "best-action-game--onimusha-way-of-the-sword",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "onimusha-way-of-the-sword",
+          "image": "/covers/onimusha-way-of-the-sword.webp"
+        },
+        {
+          "title": "Phantom Blade Zero",
+          "id": "best-action-game--phantom-blade-zero",
+          "developer": "S-Game",
+          "publisher": "S-Game",
+          "gameKey": "phantom-blade-zero",
+          "image": "/covers/phantom-blade-zero.webp"
+        },
+        {
+          "title": "Saros",
+          "id": "best-action-game--saros",
+          "developer": "Housemarque",
+          "publisher": "Sony Interactive Entertainment",
+          "gameKey": "saros",
+          "image": "/covers/saros.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-action-adventure-game",
+      "name": "Best Action / Adventure Game",
+      "namePt": "Melhor Jogo de Ação e Aventura",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "007 First Light",
+          "id": "best-action-adventure-game--007-first-light",
+          "developer": "IO Interactive",
+          "publisher": "IO Interactive",
+          "gameKey": "007-first-light",
+          "image": "/covers/007-first-light.webp"
+        },
+        {
+          "title": "Control Resonant",
+          "id": "best-action-adventure-game--control-resonant",
+          "developer": "Remedy Entertainment",
+          "publisher": "Remedy Entertainment",
+          "gameKey": "control-resonant",
+          "image": "/covers/control-resonant.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "best-action-adventure-game--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "id": "best-action-adventure-game--the-legend-of-zelda-ocarina-of-time",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "the-legend-of-zelda-ocarina-of-time",
+          "image": "/covers/the-legend-of-zelda-ocarina-of-time.webp"
+        },
+        {
+          "title": "Pragmata",
+          "id": "best-action-adventure-game--pragmata",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "pragmata",
+          "image": "/covers/pragmata.webp"
+        },
+        {
+          "title": "Resident Evil Requiem",
+          "id": "best-action-adventure-game--resident-evil-requiem",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "resident-evil-requiem",
+          "image": "/covers/resident-evil-requiem.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-role-playing-game",
+      "name": "Best Role Playing Game",
+      "namePt": "Melhor RPG",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "The Blood of Dawnwalker",
+          "id": "best-role-playing-game--the-blood-of-dawnwalker",
+          "developer": "Rebel Wolves",
+          "publisher": "Bandai Namco Entertainment",
+          "gameKey": "the-blood-of-dawnwalker",
+          "image": "/covers/the-blood-of-dawnwalker.webp"
+        },
+        {
+          "title": "Final Fantasy Resonance",
+          "id": "best-role-playing-game--final-fantasy-resonance",
+          "developer": "Lancarse",
+          "publisher": "Square Enix",
+          "gameKey": "final-fantasy-resonance",
+          "image": "/covers/final-fantasy-resonance.webp"
+        },
+        {
+          "title": "Fire Emblem: Fortune's Weave",
+          "id": "best-role-playing-game--fire-emblem-fortune-s-weave",
+          "developer": "Intelligent Systems",
+          "publisher": "Nintendo",
+          "gameKey": "fire-emblem-fortune-s-weave",
+          "image": "/covers/fire-emblem-fortune-s-weave.webp"
+        },
+        {
+          "title": "Monster Hunter Stories 3: Twisted Reflection",
+          "id": "best-role-playing-game--monster-hunter-stories-3-twisted-reflection",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "monster-hunter-stories-3-twisted-reflection",
+          "image": "/covers/monster-hunter-stories-3-twisted-reflection.webp"
+        },
+        {
+          "title": "Trails in the Sky 2nd Chapter",
+          "id": "best-role-playing-game--trails-in-the-sky-2nd-chapter",
+          "developer": "Nihon Falcom",
+          "publisher": "GungHo Online Entertainment",
+          "gameKey": "trails-in-the-sky-2nd-chapter",
+          "image": "/covers/trails-in-the-sky-2nd-chapter.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-fighting-game",
+      "name": "Best Fighting Game",
+      "namePt": "Melhor Jogo de Luta",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "2XKO",
+          "id": "best-fighting-game--2xko",
+          "developer": "Riot Games",
+          "publisher": "Riot Games",
+          "gameKey": "2xko",
+          "image": "/covers/2xko.webp"
+        },
+        {
+          "title": "Avatar Legends: The Fighting Game",
+          "id": "best-fighting-game--avatar-legends-the-fighting-game",
+          "developer": "Gameplay Group International",
+          "publisher": "Paramount Games Studio",
+          "gameKey": "avatar-legends-the-fighting-game",
+          "image": "/covers/avatar-legends-the-fighting-game.webp"
+        },
+        {
+          "title": "Invincible VS",
+          "id": "best-fighting-game--invincible-vs",
+          "developer": "Quarter Up",
+          "publisher": "Skybound Games",
+          "gameKey": "invincible-vs",
+          "image": "/covers/invincible-vs.webp"
+        },
+        {
+          "title": "Marvel Tōkon: Fighting Souls",
+          "id": "best-fighting-game--marvel-tokon-fighting-souls",
+          "developer": "Arc System Works",
+          "publisher": "Sony Interactive Entertainment",
+          "gameKey": "marvel-tokon-fighting-souls",
+          "image": "/covers/marvel-tokon-fighting-souls.webp"
+        },
+        {
+          "title": "My Hero Academia: All's Justice",
+          "id": "best-fighting-game--my-hero-academia-all-s-justice",
+          "developer": "Byking",
+          "publisher": "Bandai Namco Entertainment",
+          "gameKey": "my-hero-academia-all-s-justice",
+          "image": "/covers/my-hero-academia-all-s-justice.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-family-game",
+      "name": "Best Family Game",
+      "namePt": "Melhor Jogo para a Família",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Big Walk",
+          "id": "best-family-game--big-walk",
+          "developer": "House House",
+          "publisher": "Panic",
+          "gameKey": "big-walk",
+          "image": "/covers/big-walk.webp"
+        },
+        {
+          "title": "Lego Batman: Legacy of the Dark Knight",
+          "id": "best-family-game--lego-batman-legacy-of-the-dark-knight",
+          "developer": "TT Games",
+          "publisher": "Warner Bros. Games",
+          "gameKey": "lego-batman-legacy-of-the-dark-knight",
+          "image": "/covers/lego-batman-legacy-of-the-dark-knight.webp"
+        },
+        {
+          "title": "Nintendo Switch Sports Resort",
+          "id": "best-family-game--nintendo-switch-sports-resort",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "nintendo-switch-sports-resort",
+          "image": "/covers/nintendo-switch-sports-resort.webp"
+        },
+        {
+          "title": "Pokémon Pokopia",
+          "id": "best-family-game--pokemon-pokopia",
+          "developer": "Game Freak, Omega Force",
+          "publisher": "Nintendo",
+          "gameKey": "pokemon-pokopia",
+          "image": "/covers/pokemon-pokopia.webp"
+        },
+        {
+          "title": "Yoshi and the Mysterious Book",
+          "id": "best-family-game--yoshi-and-the-mysterious-book",
+          "developer": "Good-Feel",
+          "publisher": "Nintendo",
+          "gameKey": "yoshi-and-the-mysterious-book",
+          "image": "/covers/yoshi-and-the-mysterious-book.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-sim-strategy-game",
+      "name": "Best Sim / Strategy Game",
+      "namePt": "Melhor Jogo de Simulação ou Estratégia",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Mewgenics",
+          "id": "best-sim-strategy-game--mewgenics",
+          "developer": "Edmund McMillen, Tyler Glaiel",
+          "publisher": "Edmund McMillen, Tyler Glaiel",
+          "gameKey": "mewgenics",
+          "image": "/covers/mewgenics.webp"
+        },
+        {
+          "title": "Planet Zoo 2",
+          "id": "best-sim-strategy-game--planet-zoo-2",
+          "developer": "Frontier Developments",
+          "publisher": "Frontier Developments",
+          "gameKey": "planet-zoo-2",
+          "image": "/covers/planet-zoo-2.webp"
+        },
+        {
+          "title": "Pokémon Pokopia",
+          "id": "best-sim-strategy-game--pokemon-pokopia",
+          "developer": "Game Freak, Omega Force",
+          "publisher": "Nintendo",
+          "gameKey": "pokemon-pokopia",
+          "image": "/covers/pokemon-pokopia.webp"
+        },
+        {
+          "title": "Slay the Spire II",
+          "id": "best-sim-strategy-game--slay-the-spire-ii",
+          "developer": "Mega Crit",
+          "publisher": "Mega Crit",
+          "gameKey": "slay-the-spire-ii",
+          "image": "/covers/slay-the-spire-ii.webp"
+        },
+        {
+          "title": "Star Wars Zero Company",
+          "id": "best-sim-strategy-game--star-wars-zero-company",
+          "developer": "Bit Reactor",
+          "publisher": "Electronic Arts",
+          "gameKey": "star-wars-zero-company",
+          "image": "/covers/star-wars-zero-company.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-sports-racing-game",
+      "name": "Best Sports / Racing Game",
+      "namePt": "Melhor Jogo de Esporte ou Corrida",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "EA Sports FC 27",
+          "id": "best-sports-racing-game--ea-sports-fc-27",
+          "developer": "EA Vancouver, EA Romania",
+          "publisher": "Electronic Arts",
+          "gameKey": "ea-sports-fc-27",
+          "image": "/covers/ea-sports-fc-27.webp"
+        },
+        {
+          "title": "Forza Horizon 6",
+          "id": "best-sports-racing-game--forza-horizon-6",
+          "developer": "Playground Games",
+          "publisher": "Xbox Game Studios",
+          "gameKey": "forza-horizon-6",
+          "image": "/covers/forza-horizon-6.webp"
+        },
+        {
+          "title": "Nintendo Switch Sports Resort",
+          "id": "best-sports-racing-game--nintendo-switch-sports-resort",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "nintendo-switch-sports-resort",
+          "image": "/covers/nintendo-switch-sports-resort.webp"
+        },
+        {
+          "title": "Screamer",
+          "id": "best-sports-racing-game--screamer",
+          "developer": "Milestone",
+          "publisher": "Milestone",
+          "gameKey": "screamer",
+          "image": "/covers/screamer.webp"
+        },
+        {
+          "title": "Star Wars: Galactic Racer",
+          "id": "best-sports-racing-game--star-wars-galactic-racer",
+          "developer": "Fuse Games",
+          "publisher": "Secret Mode",
+          "gameKey": "star-wars-galactic-racer",
+          "image": "/covers/star-wars-galactic-racer.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-multiplayer-game",
+      "name": "Best Multiplayer Game",
+      "namePt": "Melhor Jogo Multiplayer",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Big Walk",
+          "id": "best-multiplayer-game--big-walk",
+          "developer": "House House",
+          "publisher": "Panic",
+          "gameKey": "big-walk",
+          "image": "/covers/big-walk.webp"
+        },
+        {
+          "title": "Call of Duty: Modern Warfare 4",
+          "id": "best-multiplayer-game--call-of-duty-modern-warfare-4",
+          "developer": "Infinity Ward",
+          "publisher": "Activision",
+          "gameKey": "call-of-duty-modern-warfare-4",
+          "image": "/covers/call-of-duty-modern-warfare-4.webp"
+        },
+        {
+          "title": "Gears of War: E-Day",
+          "id": "best-multiplayer-game--gears-of-war-e-day",
+          "developer": "The Coalition",
+          "publisher": "Xbox Game Studios",
+          "gameKey": "gears-of-war-e-day",
+          "image": "/covers/gears-of-war-e-day.webp"
+        },
+        {
+          "title": "Marathon",
+          "id": "best-multiplayer-game--marathon",
+          "developer": "Bungie",
+          "publisher": "Bungie",
+          "gameKey": "marathon",
+          "image": "/covers/marathon.webp"
+        },
+        {
+          "title": "Meccha Chameleon",
+          "id": "best-multiplayer-game--meccha-chameleon",
+          "developer": "Lemorion_1224",
+          "publisher": "Lemorion_1224",
+          "gameKey": "meccha-chameleon",
+          "image": "/covers/meccha-chameleon.webp"
+        },
+        {
+          "title": "Orbitals",
+          "id": "best-multiplayer-game--orbitals",
+          "developer": "Shapefarm",
+          "publisher": "Kepler Interactive",
+          "gameKey": "orbitals",
+          "image": "/covers/orbitals.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-user-creation",
+      "name": "Best User Creation",
+      "namePt": "Melhor Criação de Usuário",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "A Dream of Silence ReVamped",
+          "id": "best-user-creation--a-dream-of-silence-revamped",
+          "subtitle": "Campanha nova em Baldur's Gate 3 pra resgatar o Astarion, por lizardphunk",
+          "image": "/covers/a-dream-of-silence-revamped.webp"
+        },
+        {
+          "title": "Create Aeronautics",
+          "id": "best-user-creation--create-aeronautics",
+          "subtitle": "Mod de Minecraft pra construir dirigíveis e veículos com física, por Simulated Team",
+          "image": "/covers/create-aeronautics.webp"
+        },
+        {
+          "title": "nopixel V",
+          "id": "best-user-creation--nopixel-v",
+          "subtitle": "Servidor de roleplay de GTA V, por NoPixel",
+          "image": "/covers/nopixel-v.webp"
+        },
+        {
+          "title": "Star Wars Droid Tycoon",
+          "id": "best-user-creation--star-wars-droid-tycoon",
+          "subtitle": "Ilha de Fortnite pra montar e gerenciar droides, por FOAD",
+          "image": "/covers/star-wars-droid-tycoon.webp"
+        },
+        {
+          "title": "TTK",
+          "id": "best-user-creation--ttk",
+          "subtitle": "Jogo de tiro tático feito no Roblox, por Sable Digital",
+          "image": "/covers/ttk.webp"
+        }
+      ]
+    },
+    {
+      "id": "most-anticipated-game",
+      "name": "Most Anticipated Game",
+      "namePt": "Jogo Mais Aguardado",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Fable",
+          "id": "most-anticipated-game--fable",
+          "developer": "Playground Games",
+          "publisher": "Xbox Game Studios",
+          "gameKey": "fable",
+          "image": "/covers/fable.webp"
+        },
+        {
+          "title": "Final Fantasy VII Revelation",
+          "id": "most-anticipated-game--final-fantasy-vii-revelation",
+          "developer": "Square Enix",
+          "publisher": "Square Enix",
+          "gameKey": "final-fantasy-vii-revelation",
+          "image": "/covers/final-fantasy-vii-revelation.webp"
+        },
+        {
+          "title": "God of War Laufey",
+          "id": "most-anticipated-game--god-of-war-laufey",
+          "developer": "Santa Monica Studio",
+          "publisher": "Sony Interactive Entertainment",
+          "gameKey": "god-of-war-laufey",
+          "image": "/covers/god-of-war-laufey.webp"
+        },
+        {
+          "title": "Resident Evil Veronica",
+          "id": "most-anticipated-game--resident-evil-veronica",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "resident-evil-veronica",
+          "image": "/covers/resident-evil-veronica.webp"
+        },
+        {
+          "title": "The Witcher IV",
+          "id": "most-anticipated-game--the-witcher-iv",
+          "developer": "CD Projekt Red",
+          "publisher": "CD Projekt Red",
+          "gameKey": "the-witcher-iv",
+          "image": "/covers/the-witcher-iv.webp"
+        }
+      ]
+    },
+    {
+      "id": "content-creator-of-the-year",
+      "name": "Content Creator of the Year",
+      "namePt": "Criador de Conteúdo do Ano",
+      "kind": "person",
+      "nominees": [
+        {
+          "title": "CDawg",
+          "id": "content-creator-of-the-year--cdawg",
+          "image": "/covers/cdawg.webp",
+          "subtitle": "Dublador e youtuber que vive no Japão"
+        },
+        {
+          "title": "Cellbit",
+          "id": "content-creator-of-the-year--cellbit",
+          "image": "/covers/cellbit.webp",
+          "subtitle": "Streamer brasileiro, criador de Ordem Paranormal"
+        },
+        {
+          "title": "IShowSpeed",
+          "id": "content-creator-of-the-year--ishowspeed",
+          "image": "/covers/ishowspeed.webp",
+          "subtitle": "Streamer de lives e viagens pelo mundo"
+        },
+        {
+          "title": "lilsimsie",
+          "id": "content-creator-of-the-year--lilsimsie",
+          "image": "/covers/lilsimsie.webp",
+          "subtitle": "Youtuber de construções em The Sims"
+        },
+        {
+          "title": "OhnePixel",
+          "id": "content-creator-of-the-year--ohnepixel",
+          "image": "/covers/ohnepixel.webp",
+          "subtitle": "Streamer de Counter-Strike e skins"
+        }
+      ]
+    },
+    {
+      "id": "best-esports-game",
+      "name": "Best Esports Game",
+      "namePt": "Melhor Jogo de eSports",
+      "kind": "game",
+      "nominees": [
+        {
+          "title": "Counter-Strike 2",
+          "id": "best-esports-game--counter-strike-2",
+          "developer": "Valve",
+          "publisher": "Valve",
+          "gameKey": "counter-strike-2",
+          "image": "/covers/counter-strike-2.webp"
+        },
+        {
+          "title": "Dota 2",
+          "id": "best-esports-game--dota-2",
+          "developer": "Valve",
+          "publisher": "Valve",
+          "gameKey": "dota-2",
+          "image": "/covers/dota-2.webp"
+        },
+        {
+          "title": "League of Legends",
+          "id": "best-esports-game--league-of-legends",
+          "developer": "Riot Games",
+          "publisher": "Riot Games",
+          "gameKey": "league-of-legends",
+          "image": "/covers/league-of-legends.webp"
+        },
+        {
+          "title": "Mobile Legends: Bang Bang",
+          "id": "best-esports-game--mobile-legends-bang-bang",
+          "developer": "Moonton",
+          "publisher": "Moonton",
+          "gameKey": "mobile-legends-bang-bang",
+          "image": "/covers/mobile-legends-bang-bang.webp"
+        },
+        {
+          "title": "Valorant",
+          "id": "best-esports-game--valorant",
+          "developer": "Riot Games",
+          "publisher": "Riot Games",
+          "gameKey": "valorant",
+          "image": "/covers/valorant.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-esports-athlete",
+      "name": "Best Esports Athlete",
+      "namePt": "Melhor Atleta de eSports",
+      "kind": "person",
+      "nominees": [
+        {
+          "title": "Jung \"Chovy\" Ji-hoon",
+          "id": "best-esports-athlete--jung-chovy-ji-hoon",
+          "subtitle": "Gen.G, League of Legends",
+          "image": "/covers/chovy.webp"
+        },
+        {
+          "title": "Danil \"donk\" Kryshkovets",
+          "id": "best-esports-athlete--danil-donk-kryshkovets",
+          "subtitle": "Team Spirit, Counter-Strike 2",
+          "image": "/covers/donk.webp"
+        },
+        {
+          "title": "Roberto \"erde\" Lobos",
+          "id": "best-esports-athlete--roberto-erde-lobos",
+          "subtitle": "LOUD, Valorant",
+          "image": "/covers/erde.webp"
+        },
+        {
+          "title": "Ilya \"Yatoro\" Mulyarchuk",
+          "id": "best-esports-athlete--ilya-yatoro-mulyarchuk",
+          "subtitle": "Team Spirit, Dota 2",
+          "image": "/covers/yatoro.webp"
+        },
+        {
+          "title": "Mathieu \"ZywOo\" Herbaut",
+          "id": "best-esports-athlete--mathieu-zywoo-herbaut",
+          "subtitle": "Team Vitality, Counter-Strike 2",
+          "image": "/covers/zywoo.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-esports-team",
+      "name": "Best Esports Team",
+      "namePt": "Melhor Time de eSports",
+      "kind": "team",
+      "nominees": [
+        {
+          "title": "Gen.G",
+          "id": "best-esports-team--gen-g-league-of-legends",
+          "subtitle": "League of Legends",
+          "image": "/covers/gen-g-logo.webp"
+        },
+        {
+          "title": "Loud",
+          "id": "best-esports-team--loud-valorant",
+          "subtitle": "Valorant",
+          "image": "/covers/loud-logo.webp"
+        },
+        {
+          "title": "Team Falcons",
+          "id": "best-esports-team--team-falcons-counter-strike-2",
+          "subtitle": "Counter-Strike 2",
+          "image": "/covers/team-falcons-logo.webp"
+        },
+        {
+          "title": "Team Falcons",
+          "id": "best-esports-team--team-falcons-rocket-league",
+          "subtitle": "Rocket League",
+          "image": "/covers/team-falcons-logo.webp"
+        },
+        {
+          "title": "Team Spirit",
+          "id": "best-esports-team--team-spirit-dota-2",
+          "subtitle": "Dota 2",
+          "image": "/covers/team-spirit-logo.webp"
+        },
+        {
+          "title": "Team Vitality",
+          "id": "best-esports-team--team-vitality-counter-strike-2",
+          "subtitle": "Counter-Strike 2",
+          "image": "/covers/team-vitality-logo.webp"
+        }
+      ]
+    },
+    {
+      "id": "best-adaptation",
+      "name": "Best Adaptation",
+      "namePt": "Melhor Adaptação",
+      "kind": "media",
+      "nominees": [
+        {
+          "title": "Cyberpunk: Edgerunners 2",
+          "id": "best-adaptation--cyberpunk-edgerunners-2",
+          "subtitle": "Anime, baseado em Cyberpunk 2077 (CD Projekt Red)",
+          "image": "/covers/cyberpunk-edgerunners-2-adaptation.webp"
+        },
+        {
+          "title": "Fallout (season 2)",
+          "id": "best-adaptation--fallout-season-2",
+          "subtitle": "Série, baseado em the Fallout franchise (Bethesda Softworks)",
+          "image": "/covers/fallout-season-2-adaptation.webp"
+        },
+        {
+          "title": "Mortal Kombat II",
+          "id": "best-adaptation--mortal-kombat-ii",
+          "subtitle": "Filme, baseado em Mortal Kombat (Midway Games)",
+          "image": "/covers/mortal-kombat-ii-adaptation.webp"
+        },
+        {
+          "title": "Resident Evil",
+          "id": "best-adaptation--resident-evil",
+          "subtitle": "Filme (2026), baseado em Resident Evil (Capcom)",
+          "image": "/covers/resident-evil-adaptation.webp"
+        },
+        {
+          "title": "The Super Mario Galaxy Movie",
+          "id": "best-adaptation--the-super-mario-galaxy-movie",
+          "subtitle": "Animação, baseado em the Mario franchise (Nintendo)",
+          "image": "/covers/the-super-mario-galaxy-movie-adaptation.webp"
+        }
+      ]
+    },
+    {
+      "id": "players-voice",
+      "name": "Players' Voice",
+      "namePt": "Voz dos Jogadores",
+      "kind": "game",
+      "note": "Votação 100% do público. Os 5 finalistas ainda não saíram, então aqui estão os 10 jogos da 2ª fase.",
+      "nominees": [
+        {
+          "title": "007 First Light",
+          "id": "players-voice--007-first-light",
+          "developer": "IO Interactive",
+          "publisher": "IO Interactive",
+          "gameKey": "007-first-light",
+          "image": "/covers/007-first-light.webp"
+        },
+        {
+          "title": "Control Resonant",
+          "id": "players-voice--control-resonant",
+          "developer": "Remedy Entertainment",
+          "publisher": "Remedy Entertainment",
+          "gameKey": "control-resonant",
+          "image": "/covers/control-resonant.webp"
+        },
+        {
+          "title": "Crimson Desert",
+          "id": "players-voice--crimson-desert",
+          "developer": "Pearl Abyss",
+          "publisher": "Pearl Abyss",
+          "gameKey": "crimson-desert",
+          "image": "/covers/crimson-desert.webp"
+        },
+        {
+          "title": "Genshin Impact",
+          "id": "players-voice--genshin-impact",
+          "developer": "HoYoverse",
+          "publisher": "HoYoverse",
+          "gameKey": "genshin-impact",
+          "image": "/covers/genshin-impact.webp"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "id": "players-voice--grand-theft-auto-vi",
+          "developer": "Rockstar Games",
+          "publisher": "Rockstar Games",
+          "gameKey": "grand-theft-auto-vi",
+          "image": "/covers/grand-theft-auto-vi.webp"
+        },
+        {
+          "title": "Phantom Blade Zero",
+          "id": "players-voice--phantom-blade-zero",
+          "developer": "S-Game",
+          "publisher": "S-Game",
+          "gameKey": "phantom-blade-zero",
+          "image": "/covers/phantom-blade-zero.webp"
+        },
+        {
+          "title": "Pragmata",
+          "id": "players-voice--pragmata",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "pragmata",
+          "image": "/covers/pragmata.webp"
+        },
+        {
+          "title": "Resident Evil Requiem",
+          "id": "players-voice--resident-evil-requiem",
+          "developer": "Capcom",
+          "publisher": "Capcom",
+          "gameKey": "resident-evil-requiem",
+          "image": "/covers/resident-evil-requiem.webp"
+        },
+        {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "id": "players-voice--the-legend-of-zelda-ocarina-of-time",
+          "developer": "Nintendo",
+          "publisher": "Nintendo",
+          "gameKey": "the-legend-of-zelda-ocarina-of-time",
+          "image": "/covers/the-legend-of-zelda-ocarina-of-time.webp"
+        },
+        {
+          "title": "Wuthering Waves",
+          "id": "players-voice--wuthering-waves",
+          "developer": "Kuro Games",
+          "publisher": "Kuro Games",
+          "gameKey": "wuthering-waves",
+          "image": "/covers/wuthering-waves.webp"
+        }
+      ]
+    }
+  ]
+}
