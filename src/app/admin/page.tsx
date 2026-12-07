@@ -11,6 +11,7 @@ import { hasAdminAccess } from "@/lib/auth";
 import { categories, ceremony } from "@/lib/catalog";
 import { countStatuses } from "@/lib/picks";
 import { committeeAwards } from "@/lib/stats";
+import { listPersonalGames } from "@/lib/personal-store";
 import { getAppState, listBallots } from "@/lib/store";
 import type { Nominee } from "@/lib/types";
 import {
@@ -65,7 +66,7 @@ export default async function AdminPage() {
     );
   }
 
-  const [state, ballots] = await Promise.all([getAppState(), listBallots()]);
+  const [state, ballots, personalGames] = await Promise.all([getAppState(), listBallots(), listPersonalGames()]);
   const counts = ballots.map((ballot) => countStatuses(categories, ballot.picks));
   const voted = counts.reduce((sum, count) => sum + count.done + count.partial, 0);
   const skipped = counts.reduce((sum, count) => sum + count.skipped, 0);
@@ -216,6 +217,12 @@ export default async function AdminPage() {
           categories={categories}
           ballots={ballots}
           winners={state.winners}
+          personalGames={personalGames}
+          personalAside={
+            <Link href="/admin/meu-jogo-do-ano" className="text-yolk underline underline-offset-4 transition-colors duration-150 ease-out hover:text-ink">
+              Organizar jogos repetidos
+            </Link>
+          }
           winnerControl={winnerControl}
         />
       </main>

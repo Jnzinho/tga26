@@ -2,6 +2,7 @@ import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 import { setTimeout as sleep } from "node:timers/promises";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
+import { isUuid } from "./ids";
 
 const VOTER_COOKIE = "tga_voter";
 const ADMIN_COOKIE = "tga_admin";
@@ -9,7 +10,6 @@ const DEVICE_COOKIE = "tga_device";
 const ONE_YEAR = 60 * 60 * 24 * 365;
 const ONE_WEEK = 60 * 60 * 24 * 7;
 const WRONG_PASSWORD_DELAY_MS = 800;
-const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 function requireEnv(name: "VOTE_PASSWORD" | "ADMIN_PASSWORD") {
   const value = process.env[name];
@@ -88,7 +88,7 @@ export async function revokeAdminAccess() {
 export async function getDeviceId() {
   const store = await cookies();
   const value = store.get(DEVICE_COOKIE)?.value;
-  return value && UUID_PATTERN.test(value) ? value : null;
+  return value && isUuid(value) ? value : null;
 }
 
 export async function getOrCreateDeviceId() {

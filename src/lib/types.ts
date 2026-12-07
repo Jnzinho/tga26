@@ -40,3 +40,19 @@ export interface AppState {
   resultsReleased: boolean;
   winners: Record<string, string>;
 }
+
+export interface PersonalGame {
+  id: string;
+  title: string;
+  developer: string;
+  imageVersion: number | null;
+}
+
+export interface PersonalPick {
+  skipped: boolean;
+  game: PersonalGame | null;
+}
+
+export interface PersonalGameWithVoters extends PersonalGame {
+  voters: string[];
+}

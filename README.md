@@ -4,6 +4,7 @@ O bolão do grupo pro The Game Awards 2026, com cara de menu de PS1 num monitor 
 
 - **Votantes:** entram com uma senha geral, escolhem um apelido e votam. O voto fica preso ao aparelho (cookie) e dá pra editar até a votação fechar.
 - **Organização:** acessa `/admin`, entra com a senha de admin e vê quem votou, as curiosidades e os votos por categoria, marcar vencedores, encerrar a votação e liberar os resultados.
+- **Meu Jogo do Ano:** etapa extra no fim da cédula, fora da competição e pulável. Cada um escreve o jogo que mais marcou o ano (nome, desenvolvedora e imagem por link ou foto do aparelho). Nomes iguais, sem contar acento e pontuação, viram o mesmo jogo; em `/admin/meu-jogo-do-ano` dá pra juntar os escritos diferente e corrigir nome e imagem. Aparece nos resultados, no painel e num slide da cerimônia.
 - **Vaca Amarela Awards:** pelo painel, a organização abre uma cerimônia em tela cheia (`/admin/vaca-amarela-awards`). Os votantes são o comitê: em cada categoria leva quem teve mais torcida, e o palpite desempata. Use → ou espaço pra avançar, ← pra voltar e F pra tela cheia. O Jogo do Ano fica por último.
 
 A vaca amarela de megafone é um modelo low-poly feito em código com three.js (`src/lib/psx-cow.ts`), renderizado em baixa resolução com vértices tremidos, textura afim e cor reduzida com pontilhado, como no PS1.

@@ -1,5 +1,4 @@
-import { pickStatus, type PickStatus } from "@/lib/picks";
-import type { Category, Pick } from "@/lib/types";
+import type { PickStatus } from "@/lib/picks";
 
 const statusStyle: Record<PickStatus, string> = {
   empty: "bg-raised",
@@ -15,41 +14,43 @@ const statusLabel: Record<PickStatus, string> = {
   skipped: "pulada",
 };
 
+export interface TrackItem {
+  id: string;
+  label: string;
+  status: PickStatus;
+}
+
 interface ProgressTrackProps {
-  categories: Category[];
-  picks: Record<string, Pick>;
+  items: TrackItem[];
   current: number;
   onSelect: (index: number) => void;
 }
 
-export function ProgressTrack({ categories, picks, current, onSelect }: ProgressTrackProps) {
+export function ProgressTrack({ items, current, onSelect }: ProgressTrackProps) {
   return (
     <div className="flex items-center gap-4">
       <span className="font-mono text-2xl leading-none text-ink-2 tabular-nums">
-        {String(current + 1).padStart(2, "0")}/{categories.length}
+        {String(current + 1).padStart(2, "0")}/{items.length}
       </span>
       <ol className="flex flex-1 gap-1" aria-label="Progresso do voto">
-        {categories.map((category, index) => {
-          const status = pickStatus(picks[category.id]);
-          return (
-            <li key={category.id} className="flex-1">
-              <button
-                type="button"
-                onClick={() => onSelect(index)}
-                aria-current={index === current ? "step" : undefined}
-                aria-label={`${category.namePt}: ${statusLabel[status]}`}
-                title={category.namePt}
-                className="flex h-6 w-full items-center"
-              >
-                <span
-                  className={`block h-3 w-full transition-colors duration-150 ease-out ${statusStyle[status]} ${
-                    index === current ? "outline-2 outline-offset-1 outline-ink" : ""
-                  }`}
-                />
-              </button>
-            </li>
-          );
-        })}
+        {items.map((item, index) => (
+          <li key={item.id} className="flex-1">
+            <button
+              type="button"
+              onClick={() => onSelect(index)}
+              aria-current={index === current ? "step" : undefined}
+              aria-label={`${item.label}: ${statusLabel[item.status]}`}
+              title={item.label}
+              className="flex h-6 w-full items-center"
+            >
+              <span
+                className={`block h-3 w-full transition-colors duration-150 ease-out ${statusStyle[item.status]} ${
+                  index === current ? "outline-2 outline-offset-1 outline-ink" : ""
+                }`}
+              />
+            </button>
+          </li>
+        ))}
       </ol>
     </div>
   );

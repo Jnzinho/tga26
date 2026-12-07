@@ -1,18 +1,21 @@
 import { Cover } from "@/components/cover";
 import { HeartIcon, TrophyIcon } from "@/components/icons";
 import { primaryButton } from "@/components/ui";
+import { personalAsNominee } from "@/lib/personal";
 import { countStatuses, isUnfinished } from "@/lib/picks";
-import type { Category, Nominee, Pick } from "@/lib/types";
+import type { Category, Nominee, PersonalPick, Pick } from "@/lib/types";
+import { PERSONAL_LABEL } from "./personal-step";
 
 interface BallotSummaryProps {
   categories: Category[];
   picks: Record<string, Pick>;
+  personal: PersonalPick;
   votingOpen: boolean;
   ceremonyLabel: string;
   onEdit: (index: number) => void;
 }
 
-export function BallotSummary({ categories, picks, votingOpen, ceremonyLabel, onEdit }: BallotSummaryProps) {
+export function BallotSummary({ categories, picks, personal, votingOpen, ceremonyLabel, onEdit }: BallotSummaryProps) {
   const counts = countStatuses(categories, picks);
   const missing = counts.empty + counts.partial;
   const stats = [
@@ -77,6 +80,26 @@ export function BallotSummary({ categories, picks, votingOpen, ceremonyLabel, on
             </li>
           );
         })}
+        <li className="border-b border-line">
+          <button
+            type="button"
+            onClick={() => onEdit(categories.length)}
+            disabled={!votingOpen}
+            className="grid w-full gap-3 py-4 text-left transition-colors duration-150 ease-out enabled:hover:bg-surface sm:grid-cols-[1.2fr_2fr] sm:items-center sm:gap-6 sm:px-3"
+          >
+            <span className="font-medium">{PERSONAL_LABEL}</span>
+            {personal.skipped ? (
+              <span className="font-mono text-xl text-ink-3">Pulada</span>
+            ) : (
+              <span className="flex items-center gap-3">
+                <span className="h-12 w-8 shrink-0 bg-surface">
+                  {personal.game && <Cover nominee={personalAsNominee(personal.game)} className="text-sm" />}
+                </span>
+                <span className={personal.game ? "truncate" : "text-ink-3"}>{personal.game?.title ?? "Não escolhido"}</span>
+              </span>
+            )}
+          </button>
+        </li>
       </ul>
     </main>
   );

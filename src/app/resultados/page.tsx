@@ -4,6 +4,7 @@ import { ResultsBody } from "@/components/results/results-body";
 import { getDeviceId, requireVoterAccess } from "@/lib/auth";
 import { categories } from "@/lib/catalog";
 import { formatNames, leaderboard, ranks } from "@/lib/stats";
+import { listPersonalGames } from "@/lib/personal-store";
 import { getAppState, listBallots } from "@/lib/store";
 
 export default async function ResultsPage() {
@@ -11,7 +12,7 @@ export default async function ResultsPage() {
   const state = await getAppState();
   if (!state.resultsReleased) redirect("/");
 
-  const [ballots, deviceId] = await Promise.all([listBallots(), getDeviceId()]);
+  const [ballots, deviceId, personalGames] = await Promise.all([listBallots(), getDeviceId(), listPersonalGames()]);
   const me = ballots.find((ballot) => ballot.deviceId === deviceId)?.nickname;
   const board = leaderboard(categories, ballots, state.winners);
   const positions = ranks(board);
@@ -38,7 +39,13 @@ export default async function ResultsPage() {
               : `${ballots.length} pessoas votaram`}
           </p>
         </div>
-        <ResultsBody categories={categories} ballots={ballots} winners={state.winners} me={me} />
+        <ResultsBody
+          categories={categories}
+          ballots={ballots}
+          winners={state.winners}
+          me={me}
+          personalGames={personalGames}
+        />
       </main>
     </>
   );

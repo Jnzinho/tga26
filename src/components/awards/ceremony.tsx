@@ -7,22 +7,31 @@ import { ChevronLeftIcon, ChevronRightIcon, HeartIcon, SpotIcon } from "@/compon
 import { Keycap } from "@/components/keycap";
 import { PsxCow } from "@/components/psx-cow";
 import { primaryButton, quietButton } from "@/components/ui";
+import { PersonalGamesGrid } from "@/components/results/personal-games";
 import { formatNames, type CommitteeResult } from "@/lib/stats";
+import type { PersonalGameWithVoters } from "@/lib/types";
 
-type Slide = { kind: "intro" } | { kind: "nominees"; index: number } | { kind: "winner"; index: number } | { kind: "finale" };
+type Slide =
+  | { kind: "intro" }
+  | { kind: "nominees"; index: number }
+  | { kind: "winner"; index: number }
+  | { kind: "personal" }
+  | { kind: "finale" };
 
 interface CeremonyProps {
   awards: CommitteeResult[];
   committeeSize: number;
+  personalGames: PersonalGameWithVoters[];
 }
 
-function buildSlides(count: number): Slide[] {
+function buildSlides(count: number, hasPersonalGames: boolean): Slide[] {
   return [
     { kind: "intro" },
     ...Array.from({ length: count }, (_, index) => [
       { kind: "nominees" as const, index },
       { kind: "winner" as const, index },
     ]).flat(),
+    ...(hasPersonalGames ? [{ kind: "personal" as const }] : []),
     { kind: "finale" },
   ];
 }
@@ -31,8 +40,8 @@ function isControl(target: EventTarget | null) {
   return target instanceof HTMLElement && ["BUTTON", "A", "INPUT"].includes(target.tagName);
 }
 
-export function Ceremony({ awards, committeeSize }: CeremonyProps) {
-  const slides = buildSlides(awards.length);
+export function Ceremony({ awards, committeeSize, personalGames }: CeremonyProps) {
+  const slides = buildSlides(awards.length, personalGames.length > 0);
   const [position, setPosition] = useState(0);
   const stageRef = useRef<HTMLDivElement>(null);
   const slide = slides[position];
@@ -94,6 +103,7 @@ export function Ceremony({ awards, committeeSize }: CeremonyProps) {
         {slide.kind === "intro" && <Intro />}
         {slide.kind === "nominees" && award && <Nominees award={award} />}
         {slide.kind === "winner" && award && <Winner award={award} committeeSize={committeeSize} />}
+        {slide.kind === "personal" && <PersonalGames games={personalGames} />}
         {slide.kind === "finale" && <Finale awards={awards} />}
       </main>
 
@@ -184,6 +194,20 @@ function Winner({ award, committeeSize }: { award: CommitteeResult; committeeSiz
       <div className="rise-late flex flex-col gap-1 font-mono text-xl leading-6 text-ink-3">
         {award.tieBrokenByPredictions && <p>Empate na torcida, decidido pelo palpite</p>}
         {official && <p>{agrees ? "O TGA concordou com o comitê" : `No TGA quem levou foi ${official.title}`}</p>}
+      </div>
+    </div>
+  );
+}
+
+function PersonalGames({ games }: { games: PersonalGameWithVoters[] }) {
+  return (
+    <div className="mx-auto flex w-full max-w-6xl flex-col gap-10">
+      <div className="rise flex flex-col gap-2">
+        <p className="font-mono text-2xl leading-6 text-yolk">Fora da competição</p>
+        <h1 className="text-5xl leading-none font-medium sm:text-6xl">O jogo do ano de cada um</h1>
+      </div>
+      <div className="rise-late">
+        <PersonalGamesGrid games={games} />
       </div>
     </div>
   );

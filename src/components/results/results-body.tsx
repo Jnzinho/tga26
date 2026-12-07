@@ -1,15 +1,18 @@
 import type { ReactNode } from "react";
 import { categoryResults, insights, leaderboard } from "@/lib/stats";
-import type { Ballot, Category, Nominee } from "@/lib/types";
+import type { Ballot, Category, Nominee, PersonalGameWithVoters } from "@/lib/types";
 import { CategoryResultCard } from "./category-result";
 import { InsightList } from "./insight-list";
 import { Leaderboard } from "./leaderboard";
+import { PersonalGamesGrid } from "./personal-games";
 
 interface ResultsBodyProps {
   categories: Category[];
   ballots: Ballot[];
   winners: Record<string, string>;
   me?: string;
+  personalGames: PersonalGameWithVoters[];
+  personalAside?: ReactNode;
   winnerControl?: (categoryId: string) => (nominee: Nominee, isWinner: boolean) => ReactNode;
 }
 
@@ -25,7 +28,7 @@ export function Section({ title, children, aside }: { title: string; children: R
   );
 }
 
-export function ResultsBody({ categories, ballots, winners, me, winnerControl }: ResultsBodyProps) {
+export function ResultsBody({ categories, ballots, winners, me, personalGames, personalAside, winnerControl }: ResultsBodyProps) {
   const decidedCount = categories.filter((category) => winners[category.id]).length;
   const results = categoryResults(categories, ballots, winners);
 
@@ -40,6 +43,16 @@ export function ResultsBody({ categories, ballots, winners, me, winnerControl }:
       <Section title="Curiosidades">
         <InsightList insights={insights(categories, ballots, winners)} />
       </Section>
+
+      {(personalGames.length > 0 || personalAside) && (
+        <Section title="Meu Jogo do Ano" aside={personalAside}>
+          {personalGames.length > 0 ? (
+            <PersonalGamesGrid games={personalGames} />
+          ) : (
+            <p className="text-ink-2">Ninguém escolheu o próprio jogo do ano ainda</p>
+          )}
+        </Section>
+      )}
 
       <Section title="Categorias">
         <div className="grid gap-x-12 gap-y-12 lg:grid-cols-2">

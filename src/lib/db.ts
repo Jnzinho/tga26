@@ -50,11 +50,34 @@ async function migrate(sql: Sql) {
     );
     insert into app_state (id) values (1) on conflict do nothing;
 
+    create table if not exists personal_games (
+      id uuid primary key default gen_random_uuid(),
+      title text not null,
+      developer text not null default '',
+      image bytea,
+      updated_at timestamptz not null default now()
+    );
+
+    create table if not exists personal_game_keys (
+      key text primary key,
+      game_id uuid not null references personal_games (id) on delete cascade
+    );
+
+    create table if not exists personal_picks (
+      device_id uuid primary key references ballots (device_id) on delete cascade,
+      game_id uuid references personal_games (id) on delete set null,
+      skipped boolean not null default false,
+      updated_at timestamptz not null default now()
+    );
+
     -- The app talks to Postgres directly as the table owner; RLS without policies
     -- keeps Supabase's public REST API from exposing these tables.
     alter table ballots enable row level security;
     alter table picks enable row level security;
     alter table app_state enable row level security;
+    alter table personal_games enable row level security;
+    alter table personal_game_keys enable row level security;
+    alter table personal_picks enable row level security;
   `);
 }
 

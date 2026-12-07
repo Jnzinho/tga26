@@ -6,6 +6,7 @@ import { SingleFieldForm } from "@/components/single-field-form";
 import { TitleScreen } from "@/components/title-screen";
 import { getDeviceId, requireVoterAccess } from "@/lib/auth";
 import { categories, ceremony } from "@/lib/catalog";
+import { getPersonalPick } from "@/lib/personal-store";
 import { getAppState, getBallot } from "@/lib/store";
 
 export default async function Home() {
@@ -17,11 +18,13 @@ export default async function Home() {
   const ballot = deviceId ? await getBallot(deviceId) : null;
 
   if (ballot) {
+    const personal = await getPersonalPick(ballot.deviceId);
     return (
       <Ballot
         categories={categories}
         nickname={ballot.nickname}
         initialPicks={ballot.picks}
+        initialPersonal={personal}
         votingOpen={state.votingOpen}
         ceremonyLabel={ceremony.label}
       />
