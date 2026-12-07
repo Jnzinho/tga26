@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRightIcon } from "@/components/icons";
 import { Masthead } from "@/components/masthead";
+import { PersonalGamesGrid } from "@/components/results/personal-games";
 import { ResultsBody, Section } from "@/components/results/results-body";
 import { SubmitButton } from "@/components/submit-button";
 import { primaryButton, secondaryButton } from "@/components/ui";
@@ -217,14 +218,26 @@ export default async function AdminPage() {
           categories={categories}
           ballots={ballots}
           winners={state.winners}
-          personalGames={personalGames}
-          personalAside={
-            <Link href="/admin/meu-jogo-do-ano" className="text-yolk underline underline-offset-4 transition-colors duration-150 ease-out hover:text-ink">
+          winnerControl={winnerControl}
+        />
+
+        <Section
+          title="Meu Jogo do Ano"
+          aside={
+            <Link
+              href="/admin/meu-jogo-do-ano"
+              className="text-yolk underline underline-offset-4 transition-colors duration-150 ease-out hover:text-ink"
+            >
               Organizar jogos repetidos
             </Link>
           }
-          winnerControl={winnerControl}
-        />
+        >
+          {personalGames.length > 0 ? (
+            <PersonalGamesGrid games={personalGames} />
+          ) : (
+            <p className="text-ink-2">Ninguém escolheu o próprio jogo do ano ainda</p>
+          )}
+        </Section>
       </main>
     </>
   );

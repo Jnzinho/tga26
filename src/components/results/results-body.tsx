@@ -11,8 +11,7 @@ interface ResultsBodyProps {
   ballots: Ballot[];
   winners: Record<string, string>;
   me?: string;
-  personalGames: PersonalGameWithVoters[];
-  personalAside?: ReactNode;
+  personalGames?: PersonalGameWithVoters[];
   winnerControl?: (categoryId: string) => (nominee: Nominee, isWinner: boolean) => ReactNode;
 }
 
@@ -28,7 +27,7 @@ export function Section({ title, children, aside }: { title: string; children: R
   );
 }
 
-export function ResultsBody({ categories, ballots, winners, me, personalGames, personalAside, winnerControl }: ResultsBodyProps) {
+export function ResultsBody({ categories, ballots, winners, me, personalGames, winnerControl }: ResultsBodyProps) {
   const decidedCount = categories.filter((category) => winners[category.id]).length;
   const results = categoryResults(categories, ballots, winners);
 
@@ -44,13 +43,9 @@ export function ResultsBody({ categories, ballots, winners, me, personalGames, p
         <InsightList insights={insights(categories, ballots, winners)} />
       </Section>
 
-      {(personalGames.length > 0 || personalAside) && (
-        <Section title="Meu Jogo do Ano" aside={personalAside}>
-          {personalGames.length > 0 ? (
-            <PersonalGamesGrid games={personalGames} />
-          ) : (
-            <p className="text-ink-2">Ninguém escolheu o próprio jogo do ano ainda</p>
-          )}
+      {personalGames && personalGames.length > 0 && (
+        <Section title="Meu Jogo do Ano">
+          <PersonalGamesGrid games={personalGames} />
         </Section>
       )}
 
