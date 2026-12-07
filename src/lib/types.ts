@@ -15,6 +15,7 @@ export interface Category {
   name: string;
   namePt: string;
   description: string;
+  link?: { label: string; href: string };
   kind: CategoryKind;
   note?: string;
   nominees: Nominee[];

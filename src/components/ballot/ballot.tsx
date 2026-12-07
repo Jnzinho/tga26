@@ -124,6 +124,16 @@ export function Ballot({ categories, nickname, initialPicks, votingOpen, ceremon
         <div className="flex flex-col gap-2">
           <h1 className="text-4xl leading-tight font-medium sm:text-5xl">{category.namePt}</h1>
           <p className="max-w-prose text-lg leading-7 text-ink-2">{category.description}</p>
+          {category.link && (
+            <a
+              href={category.link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="self-start font-mono text-xl leading-6 text-yolk underline underline-offset-4 transition-colors duration-150 ease-out hover:text-ink"
+            >
+              {category.link.label}
+            </a>
+          )}
           {category.note && <p className="max-w-prose font-mono text-xl leading-6 text-ink-3">{category.note}</p>}
         </div>
 
