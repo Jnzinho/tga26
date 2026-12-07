@@ -123,10 +123,8 @@ export function Ballot({ categories, nickname, initialPicks, votingOpen, ceremon
 
         <div className="flex flex-col gap-2">
           <h1 className="text-4xl leading-tight font-medium sm:text-5xl">{category.namePt}</h1>
-          <p className="font-mono text-2xl leading-6 text-ink-3" lang="en">
-            {category.name}
-          </p>
-          {category.note && <p className="max-w-prose pt-2 text-ink-2">{category.note}</p>}
+          <p className="max-w-prose text-lg leading-7 text-ink-2">{category.description}</p>
+          {category.note && <p className="max-w-prose font-mono text-xl leading-6 text-ink-3">{category.note}</p>}
         </div>
 
         {pick.skipped ? (

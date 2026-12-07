@@ -6,6 +6,7 @@ const goty: Category = {
   id: GOTY_ID,
   name: "Game of the Year",
   namePt: "Jogo do Ano",
+  description: "",
   kind: "game",
   nominees: [
     { id: "alpha", title: "Alpha", gameKey: "alpha" },
@@ -18,6 +19,7 @@ const rpg: Category = {
   id: "best-rpg",
   name: "Best RPG",
   namePt: "Melhor RPG",
+  description: "",
   kind: "game",
   nominees: [
     { id: "alpha-rpg", title: "Alpha", gameKey: "alpha" },
@@ -29,6 +31,7 @@ const score: Category = {
   id: "best-score",
   name: "Best Score and Music",
   namePt: "Melhor Trilha",
+  description: "",
   kind: "game",
   nominees: [
     { id: "alpha-score", title: "Alpha", gameKey: "alpha" },

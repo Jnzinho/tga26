@@ -8,6 +8,7 @@
       "id": "game-of-the-year",
       "name": "Game of the Year",
       "namePt": "Jogo do Ano",
+      "description": "Reconhece o jogo que entrega a melhor experiência em todas as áreas criativas e técnicas.",
       "kind": "game",
       "nominees": [
         {
@@ -64,6 +65,7 @@
       "id": "best-game-direction",
       "name": "Best Game Direction",
       "namePt": "Melhor Direção de Jogo",
+      "description": "Para a visão criativa e a inovação de destaque na direção e no design do jogo.",
       "kind": "game",
       "nominees": [
         {
@@ -112,6 +114,7 @@
       "id": "best-narrative",
       "name": "Best Narrative",
       "namePt": "Melhor Narrativa",
+      "description": "Para a melhor narrativa e construção de história em um jogo.",
       "kind": "game",
       "nominees": [
         {
@@ -160,6 +163,7 @@
       "id": "best-art-direction",
       "name": "Best Art Direction",
       "namePt": "Melhor Direção de Arte",
+      "description": "Para a conquista criativa e/ou técnica de destaque em design artístico e animação.",
       "kind": "game",
       "nominees": [
         {
@@ -208,6 +212,7 @@
       "id": "best-score-and-music",
       "name": "Best Score and Music",
       "namePt": "Melhor Trilha Sonora",
+      "description": "Para a melhor música, incluindo trilha original, canção original e/ou trilha licenciada.",
       "kind": "game",
       "nominees": [
         {
@@ -256,6 +261,7 @@
       "id": "best-audio-design",
       "name": "Best Audio Design",
       "namePt": "Melhor Design de Áudio",
+      "description": "Reconhece o melhor áudio e design de som dentro do jogo.",
       "kind": "game",
       "nominees": [
         {
@@ -304,6 +310,7 @@
       "id": "best-performance",
       "name": "Best Performance",
       "namePt": "Melhor Atuação",
+      "description": "Para uma atuação individual em dublagem, captura de movimento e/ou captura de performance.",
       "kind": "person",
       "nominees": [
         {
@@ -347,6 +354,7 @@
       "id": "innovation-in-accessibility",
       "name": "Innovation in Accessibility",
       "namePt": "Inovação em Acessibilidade",
+      "description": "Reconhece software e/ou hardware que leva a mídia adiante com recursos, tecnologia e conteúdo que deixam os jogos acessíveis pra ainda mais gente.",
       "kind": "game",
       "nominees": [
         {
@@ -395,6 +403,7 @@
       "id": "games-for-impact",
       "name": "Games for Impact",
       "namePt": "Jogos de Impacto",
+      "description": "Para um jogo instigante, com significado ou mensagem social profunda.",
       "kind": "game",
       "nominees": [
         {
@@ -451,6 +460,7 @@
       "id": "best-ongoing-game",
       "name": "Best Ongoing Game",
       "namePt": "Melhor Jogo Contínuo",
+      "description": "Para um jogo com desenvolvimento contínuo de conteúdo que faz a experiência evoluir, com foco em jogos lançados em anos anteriores.",
       "kind": "game",
       "nominees": [
         {
@@ -499,6 +509,7 @@
       "id": "best-community-support",
       "name": "Best Community Support",
       "namePt": "Melhor Suporte à Comunidade",
+      "description": "Reconhece um jogo e seu estúdio pelo suporte e pela transparência com a comunidade, incluindo redes sociais e atualizações.",
       "kind": "game",
       "nominees": [
         {
@@ -547,6 +558,7 @@
       "id": "best-independent-game",
       "name": "Best Independent Game",
       "namePt": "Melhor Jogo Independente",
+      "description": "Para um jogo que arrisca mais, criado fora do sistema tradicional de publicadoras.",
       "kind": "game",
       "nominees": [
         {
@@ -595,6 +607,7 @@
       "id": "best-debut-indie-game",
       "name": "Best Debut Indie Game",
       "namePt": "Melhor Estreia Indie",
+      "description": "Reconhece um estúdio independente que lançou o primeiro jogo em 2026.",
       "kind": "game",
       "nominees": [
         {
@@ -643,6 +656,7 @@
       "id": "best-mobile-game",
       "name": "Best Mobile Game",
       "namePt": "Melhor Jogo Mobile",
+      "description": "Para o melhor jogo jogável em um dispositivo móvel.",
       "kind": "game",
       "nominees": [
         {
@@ -691,6 +705,7 @@
       "id": "best-vr-ar-game",
       "name": "Best VR / AR Game",
       "namePt": "Melhor Jogo de VR / AR",
+      "description": "Para a melhor experiência em realidade virtual, mista ou aumentada.",
       "kind": "game",
       "nominees": [
         {
@@ -739,6 +754,7 @@
       "id": "best-action-game",
       "name": "Best Action Game",
       "namePt": "Melhor Jogo de Ação",
+      "description": "Para os melhores jogos de ação focados em combate.",
       "kind": "game",
       "nominees": [
         {
@@ -787,6 +803,7 @@
       "id": "best-action-adventure-game",
       "name": "Best Action / Adventure Game",
       "namePt": "Melhor Jogo de Ação e Aventura",
+      "description": "Para os melhores jogos de ação e aventura, que juntam combate, exploração e quebra-cabeças.",
       "kind": "game",
       "nominees": [
         {
@@ -843,6 +860,7 @@
       "id": "best-role-playing-game",
       "name": "Best Role Playing Game",
       "namePt": "Melhor RPG",
+      "description": "Para os melhores jogos com personalização e progressão de personagem profundas, offline ou online.",
       "kind": "game",
       "nominees": [
         {
@@ -891,6 +909,7 @@
       "id": "best-fighting-game",
       "name": "Best Fighting Game",
       "namePt": "Melhor Jogo de Luta",
+      "description": "Para um jogo feito principalmente em torno do combate um contra um.",
       "kind": "game",
       "nominees": [
         {
@@ -939,6 +958,7 @@
       "id": "best-family-game",
       "name": "Best Family Game",
       "namePt": "Melhor Jogo para a Família",
+      "description": "Para o melhor jogo pra jogar em família.",
       "kind": "game",
       "nominees": [
         {
@@ -987,6 +1007,7 @@
       "id": "best-sim-strategy-game",
       "name": "Best Sim / Strategy Game",
       "namePt": "Melhor Jogo de Simulação ou Estratégia",
+      "description": "Para o melhor jogo de simulação, estratégia em tempo real ou estratégia por turnos.",
       "kind": "game",
       "nominees": [
         {
@@ -1035,6 +1056,7 @@
       "id": "best-sports-racing-game",
       "name": "Best Sports / Racing Game",
       "namePt": "Melhor Jogo de Esporte ou Corrida",
+      "description": "Para jogos de esporte e corrida, tradicionais ou não.",
       "kind": "game",
       "nominees": [
         {
@@ -1083,6 +1105,7 @@
       "id": "best-multiplayer-game",
       "name": "Best Multiplayer Game",
       "namePt": "Melhor Jogo Multiplayer",
+      "description": "Para a melhor jogabilidade e design multiplayer online, incluindo cooperativo e massivo.",
       "kind": "game",
       "nominees": [
         {
@@ -1139,6 +1162,7 @@
       "id": "best-user-creation",
       "name": "Best User Creation",
       "namePt": "Melhor Criação de Usuário",
+      "description": "Categoria nova deste ano, para experiências criadas por jogadores dentro de outros jogos, como mods, mapas e servidores.",
       "kind": "game",
       "nominees": [
         {
@@ -1177,6 +1201,7 @@
       "id": "most-anticipated-game",
       "name": "Most Anticipated Game",
       "namePt": "Jogo Mais Aguardado",
+      "description": "Um jogo já anunciado, com lançamento depois de 10 de dezembro de 2026, que mais mostra potencial de levar a mídia adiante.",
       "kind": "game",
       "nominees": [
         {
@@ -1225,6 +1250,7 @@
       "id": "content-creator-of-the-year",
       "name": "Content Creator of the Year",
       "namePt": "Criador de Conteúdo do Ano",
+      "description": "Reconhece um streamer ou criador de conteúdo que teve um impacto importante e positivo na comunidade.",
       "kind": "person",
       "nominees": [
         {
@@ -1263,6 +1289,7 @@
       "id": "best-esports-game",
       "name": "Best Esports Game",
       "namePt": "Melhor Jogo de eSports",
+      "description": "Para o jogo que entregou a melhor experiência competitiva, com torneios, comunidade e atualizações.",
       "kind": "game",
       "nominees": [
         {
@@ -1311,6 +1338,7 @@
       "id": "best-esports-athlete",
       "name": "Best Esports Athlete",
       "namePt": "Melhor Atleta de eSports",
+      "description": "Para o atleta de eSports com o melhor desempenho e a melhor conduta em 2026, de qualquer jogo.",
       "kind": "person",
       "nominees": [
         {
@@ -1349,6 +1377,7 @@
       "id": "best-esports-team",
       "name": "Best Esports Team",
       "namePt": "Melhor Time de eSports",
+      "description": "Para um time de eSports específico, não a organização inteira, com o melhor desempenho e a melhor conduta em 2026.",
       "kind": "team",
       "nominees": [
         {
@@ -1393,6 +1422,7 @@
       "id": "best-adaptation",
       "name": "Best Adaptation",
       "namePt": "Melhor Adaptação",
+      "description": "Reconhece obras que adaptam um videogame com fidelidade para outra mídia, como série, filme, podcast ou quadrinho.",
       "kind": "media",
       "nominees": [
         {
@@ -1431,8 +1461,9 @@
       "id": "players-voice",
       "name": "Players' Voice",
       "namePt": "Voz dos Jogadores",
+      "description": "Prêmio decidido 100% pelo voto do público.",
       "kind": "game",
-      "note": "Votação 100% do público. Os 5 finalistas ainda não saíram, então aqui estão os 10 jogos da 2ª fase.",
+      "note": "Os 5 finalistas ainda não saíram, então aqui estão os 10 jogos da 2ª fase.",
       "nominees": [
         {
           "title": "007 First Light",

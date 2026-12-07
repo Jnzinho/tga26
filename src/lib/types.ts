@@ -14,6 +14,7 @@ export interface Category {
   id: string;
   name: string;
   namePt: string;
+  description: string;
   kind: CategoryKind;
   note?: string;
   nominees: Nominee[];
